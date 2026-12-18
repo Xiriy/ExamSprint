@@ -1,0 +1,20 @@
+MCQ [Terminology] Which word describes the study of tissues?
+- Anatomy
+* Histology
+- Physiology
+- Cytology
+> Histology focuses on tissues. Cytology focuses on cells.
+
+SAQ [Terminology] How do anatomy and physiology differ?
+= Anatomy describes structure. Physiology describes function.
+> Check that you mentioned both structure and function.
+
+MCQ [Study skills] Which activity is a form of active recall?
+* Answering a question with your notes closed
+- Highlighting a paragraph
+- Reading an answer twice
+> Recall involves retrieving information from memory.
+
+SAQ [Study skills] اذكر مثالاً على الاسترجاع النشط.
+= إغلاق الملاحظات ومحاولة الإجابة عن سؤال من الذاكرة.
+> أي مثال يتضمن استرجاع المعلومة من الذاكرة مقبول.

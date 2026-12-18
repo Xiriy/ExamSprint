@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExamSprint · Practice room</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong><span class="logo">»</span> ExamSprint</strong><span id="clock">Offline practice</span></div></header>
+<main>
+<section id="setup">
+<small>01 / PRACTICE ROOM</small>
+<h1>Build a practice exam<span>.</span></h1>
+<p>Paste your question bank or try the sample. Answers stay on this device.</p>
+<div class="layout">
+<div class="box">
+<div class="row"><h2>Question bank</h2><button id="load">Load sample</button></div>
+<textarea id="bank" aria-label="Question bank" spellcheck="false" dir="auto"></textarea>
+<div class="row"><label class="import">↑ Import .txt<input id="file" type="file" accept=".txt,text/plain"></label><button id="clear">Clear</button></div>
+<details><summary>How to format questions</summary>
+<p>Separate questions with a blank line. Put the topic in brackets. Use * for the correct choice, - for other choices, = for a model answer and > for an optional explanation.</p>
+<pre>MCQ [Math] What is 2 + 2?
+- 3
+* 4
+> Two pairs make four.
+
+SAQ [Math] Define an even number.
+= An integer divisible by two.</pre></details></div>
+<aside class="box"><h2>Session settings</h2><div id="counts" aria-live="polite"></div>
+<label for="time">Time limit</label>
+<select id="time"><option value="0">Untimed</option><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select>
+<label><input type="checkbox" id="shuffle"> Shuffle questions</label>
+<button id="start" class="primary">Start practice →</button>
+<p class="hint">MCQs are scored automatically. You’ll mark your written answers using the key after submission.</p></aside>
+</div></section>
+<section id="exam" hidden>
+<div class="row"><small id="progress"></small><button id="exit">End session</button></div>
+<progress id="bar"></progress>
+<div class="box"><small id="tag"></small><h2 id="prompt" dir="auto"></h2><div id="choices"></div>
+<div class="row"><button id="prev">← Back</button><button id="next" class="primary"></button></div></div>
+<div id="jump"></div><p id="answered"></p>
+</section>
+<section id="review" hidden>
+<small id="resultLabel">SESSION REVIEW</small><h1 id="score"></h1><p id="instruction"></p>
+<div id="topics"></div><div class="row buttons"><button id="reset">← Edit bank</button><button id="save">Save results ↓</button><button id="retry" class="primary">Retry missed →</button></div>
+<div id="cards"></div></section>
+<footer>ExamSprint &nbsp; / &nbsp; No account required · Closing this tab clears your session.</footer>
+</main>
+<script src="engine.js"></script><script src="app.js"></script>
+</html>
